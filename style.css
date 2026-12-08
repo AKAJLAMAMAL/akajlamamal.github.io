@@ -77,7 +77,7 @@ nav a:hover {
 
 
 .converter {
-    background: var(--card);
+    background: #eeeeee;
     border: 1px solid var(--border);
     border-radius: 16px;
     padding: 30px;
