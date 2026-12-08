@@ -22,7 +22,6 @@ body {
     line-height: 1.6;
 }
 
-/* NAVBAR */
 
 .navbar {
     display: flex;
@@ -55,7 +54,6 @@ nav a:hover {
     color: var(--orange);
 }
 
-/* MAIN */
 
 .container {
     width: 85%;
@@ -66,7 +64,11 @@ nav a:hover {
 .hero {
     padding: 65px 0 35px;
 }
-
+.logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
 .hero h1 {
     font-size: 38px;
     margin-bottom: 8px;
@@ -77,7 +79,6 @@ nav a:hover {
     font-size: 14px;
 }
 
-/* CONVERTER */
 
 .converter {
     background: var(--card);
@@ -139,7 +140,6 @@ nav a:hover {
     margin-top: 18px;
 }
 
-/* EXCHANGE RATES */
 
 .rates-section {
     margin-bottom: 60px;
@@ -187,7 +187,6 @@ nav a:hover {
     font-size: 13px;
 }
 
-/* CURRENCY TABLE */
 
 .currency-list {
     margin-bottom: 60px;
@@ -222,7 +221,6 @@ tbody tr:hover {
     background: #253149;
 }
 
-/* FOOTER */
 
 footer {
     text-align: center;
@@ -237,8 +235,6 @@ footer h3 {
     color: var(--orange);
     font-size: 20px;
 }
-
-/* MOBILE */
 
 @media (max-width: 750px) {
     .rate-grid {
