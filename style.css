@@ -32,7 +32,7 @@ body {
 }
 
 .logo {
-  width: 45px;
+  wid: 45px;
   height: 45px;
   object-fit: contain;
     background-color: white;
@@ -56,8 +56,8 @@ nav a:hover {
 
 
 .container {
-    width: 85%;
-    max-width: 1050px;
+    wid: 85%;
+    max-wid: 1050px;
     margin: auto;
 }
 
@@ -200,7 +200,7 @@ nav a:hover {
 }
 
 table {
-    width: 100%;
+    wid: 100%;
     border-collapse: collapse;
     background: var(--card);
     border-radius: 12px;
@@ -215,7 +215,7 @@ th, td {
 
 th {
     color: var(--orange);
-    background: #202b40;
+    background: #eeeeee;
     font-size: 13px;
 }
 
@@ -225,7 +225,7 @@ td {
 }
 
 tbody tr:hover {
-    background: #253149;
+        background: #f0f0f0;
 }
 
 
