@@ -1,11 +1,148 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FX World - Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Welcome to my website!</h1>
-    <p>Hosted with GitHub Pages.</p>
+
+<header class="navbar">
+    <a href="#" class="logo">💱 FX WORLD</a>
+    <nav>
+        <a href="#converter">Converter</a>
+        <a href="#rates">Rates</a>
+        <a href="#currencies">Currencies</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <span class="tag">GLOBAL CURRENCY DIRECTORY</span>
+        <h1>Currency <span>Converter.</span></h1>
+        <p>Explore popular currencies and exchange rates
+        around the world.</p>
+    </section>
+
+    <section class="converter" id="converter">
+        <h2>Popular Conversion</h2>
+        <p class="muted">Example: US Dollar to Euro</p>
+
+        <div class="conversion-box">
+            <div class="currency">
+                <label>FROM</label>
+                <h3>🇺🇸 USD</h3>
+                <p>US Dollar</p>
+            </div>
+
+            <div class="arrow">⇄</div>
+
+            <div class="currency">
+                <label>TO</label>
+                <h3>🇪🇺 EUR</h3>
+                <p>Euro</p>
+            </div>
+        </div>
+
+        <div class="result">
+            <p>$100 USD</p>
+            <h1>€85.00</h1>
+            <span>Illustrative conversion result</span>
+        </div>
+    </section>
+
+    <section id="rates">
+        <h2>Popular Exchange Rates</h2>
+
+        <div class="rate-grid">
+
+            <article class="rate-card">
+                <span>🇺🇸 → 🇪🇺</span>
+                <h3>USD / EUR</h3>
+                <h2>0.85</h2>
+                <p>1 USD = 0.85 EUR</p>
+            </article>
+
+            <article class="rate-card">
+                <span>🇺🇸 → 🇬🇧</span>
+                <h3>USD / GBP</h3>
+                <h2>0.74</h2>
+                <p>1 USD = 0.74 GBP</p>
+            </article>
+
+            <article class="rate-card">
+                <span>🇺🇸 → 🇯🇵</span>
+                <h3>USD / JPY</h3>
+                <h2>150.00</h2>
+                <p>1 USD = 150 JPY</p>
+            </article>
+
+            <article class="rate-card">
+                <span>🇺🇸 → 🇨🇦</span>
+                <h3>USD / CAD</h3>
+                <h2>1.38</h2>
+                <p>1 USD = 1.38 CAD</p>
+            </article>
+
+            <article class="rate-card">
+                <span>🇪🇺 → 🇺🇸</span>
+                <h3>EUR / USD</h3>
+                <h2>1.18</h2>
+                <p>1 EUR = 1.18 USD</p>
+            </article>
+
+            <article class="rate-card">
+                <span>🇺🇸 → 🇨🇭</span>
+                <h3>USD / CHF</h3>
+                <h2>0.80</h2>
+                <p>1 USD = 0.80 CHF</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="currencies" class="currency-list">
+        <h2>World Currencies</h2>
+        <p class="muted">A directory of popular global currencies.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Currency</th>
+                    <th>Code</th>
+                    <th>Symbol</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr><td>🇺🇸 US Dollar</td><td>USD</td><td>$</td></tr>
+                <tr><td>🇪🇺 Euro</td><td>EUR</td><td>€</td></tr>
+                <tr><td>🇬🇧 British Pound</td><td>GBP</td><td>£</td></tr>
+                <tr><td>🇯🇵 Japanese Yen</td><td>JPY</td><td>¥</td></tr>
+                <tr><td>🇨🇦 Canadian Dollar</td><td>CAD</td><td>$</td></tr>
+                <tr><td>🇦🇺 Australian Dollar</td><td>AUD</td><td>$</td></tr>
+                <tr><td>🇨🇭 Swiss Franc</td><td>CHF</td><td>Fr</td></tr>
+                <tr><td>🇨🇳 Chinese Yuan</td><td>CNY</td><td>¥</td></tr>
+                <tr><td>🇮🇳 Indian Rupee</td><td>INR</td><td>₹</td></tr>
+                <tr><td>🇰🇷 South Korean Won</td><td>KRW</td><td>₩</td></tr>
+                <tr><td>🇲🇽 Mexican Peso</td><td>MXN</td><td>$</td></tr>
+                <tr><td>🇧🇷 Brazilian Real</td><td>BRL</td><td>R$</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<footer>
+    <h3>💱 FX WORLD</h3>
+    <p>Currency reference and educational directory.</p>
+    <p>Exchange rates shown are illustrative examples.</p>
+    <p>© 2026 FX World</p>
+</footer>
+
 </body>
 </html>
